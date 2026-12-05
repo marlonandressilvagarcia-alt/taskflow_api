@@ -1,0 +1,15 @@
+package com.taskflow.api.dto;
+
+import io.swagger.v3.oas.annotations.media.Schema;
+
+@Schema(description = "Representación de una categoría registrada")
+public record CategoryResponseDTO(
+        @Schema(description = "Identificador único de la categoría", example = "1")
+        Long id,
+
+        @Schema(description = "Nombre de la categoría", example = "Backend")
+        String name,
+
+        @Schema(description = "Descripción de la categoría", example = "Tareas relacionadas con API y base de datos")
+        String description
+) {}
