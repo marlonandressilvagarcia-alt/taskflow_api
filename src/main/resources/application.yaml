@@ -21,6 +21,12 @@ spring:
 taskflow:
   environment: Desarrollo Local (MySQL)
   max-tasks: 100
+  security:
+    cors:
+      allowed-origins:
+        - "http://localhost:3000"
+        - "http://localhost:5173"
+
 jwt:
   secret: "clave-super-secreta-para-taskflow-api-2026-minimo-32-chars"
   expiration-ms: 3600000
